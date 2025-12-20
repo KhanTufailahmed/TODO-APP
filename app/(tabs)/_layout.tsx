@@ -5,7 +5,26 @@ import { Ionicons } from "@expo/vector-icons";
 
 const TabsLayout = () => {
   return (
-    <Tabs>
+    <Tabs
+      screenOptions={{
+        tabBarActiveTintColor: "red",
+        tabBarInactiveTintColor: "green",
+        tabBarStyle: {
+          backgroundColor: "#1e293b",
+          borderTopWidth: 1,
+          borderTopColor: "yellow",
+          height: 90,
+          paddingTop: 10,
+          paddingBottom: 30,
+        },
+        tabBarLabelStyle: {
+          fontSize:12,
+          fontWeight:"600"
+        },
+        headerShown: false
+
+      }}
+    >
       <Tabs.Screen
         name="index"
         options={{
